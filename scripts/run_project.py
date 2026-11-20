@@ -215,7 +215,8 @@ def main():
             mysql=connection.server_info, mongodb=client.server_info()['version'],
             comparison='Result multisets, numeric values rounded to six decimals; 17 queries x 3 models',
             validation_checks_passed=4, checks=checks, timings=timings,
-            timing_method='One warm-up then repeated client wall time including fetch and decoding; Q12 excluded from timings')
+            timing_method=('Not collected (--skip-benchmark)' if args.skip_benchmark else
+                'One warm-up then repeated client wall time including fetch and decoding; Q12 excluded from timings'))
         (args.output/'verification.json').write_text(json.dumps(result, indent=2)+'\n')
         (args.output/'mysql_explain.json').write_text(json.dumps(plans, indent=2, default=str)+'\n')
         print(f'PASS: {len(checks)} equivalence checks and 4 invalid-age rejection checks', flush=True)

@@ -29,4 +29,5 @@ this teaching comparison, not evidence that one engine is universally faster.
 
 No numeric speedup is claimed without a successful run. GitHub Actions uploads
 `verification.json` and `mysql_explain.json`; generated datasets and local results
-are not committed. CI timings characterize that hosted runner only.
+are not committed. CI runs correctness checks with `--skip-benchmark`; the recorded
+local demo provides timing samples without treating shared CI infrastructure as a benchmark.

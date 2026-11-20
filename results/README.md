@@ -4,7 +4,7 @@
 Successful GitHub Actions runs expose the same files as downloadable artifacts:
 
 - `verification.json`: versions, input provenance, 51 equivalence checks, four
-  validator rejection checks, and repeated timing samples.
+  validator rejection checks, and repeated timing samples when benchmarking is enabled.
 - `mysql_explain.json`: plans before and after optional secondary indexes.
 
 See the Actions badge in the main README for the current commit's status.

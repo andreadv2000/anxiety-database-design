@@ -99,7 +99,8 @@ The included [recorded demo run](results/summary.md) passed **51 SQL/MongoDB res
 comparisons and four invalid-age rejection checks** on 11,000 generated records.
 Seven unit tests also cover data preparation and result normalization.
 
-GitHub Actions runs the data tests and full SQL/MongoDB verification. A green badge
+GitHub Actions runs the data tests and full SQL/MongoDB correctness verification
+without benchmarking shared CI infrastructure. A green badge
 means the checks passed for that commit; detailed JSON results are attached to its run.
 Result comparison rounds numeric values to six decimal places and preserves duplicate
 row counts. SQL secondary indexes must not change the answers.
