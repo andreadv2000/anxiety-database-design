@@ -1,0 +1,1215 @@
+{
+  "created_at": "2026-11-20T14:16:12.616654+00:00",
+  "data": {
+    "provenance": {
+      "kind": "synthetic_demo",
+      "seed": 42
+    },
+    "records": 11000,
+    "table_counts": {
+      "occupations": 13,
+      "medications": 2,
+      "life_events": 2,
+      "persons": 11000,
+      "health_metrics": 11000,
+      "psychological_profiles": 11000
+    }
+  },
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "mysql": "8.4.13",
+  "mongodb": "8.0.38",
+  "comparison": "Result multisets, numeric values rounded to six decimals; 17 queries x 3 models",
+  "validation_checks_passed": 4,
+  "checks": [
+    {
+      "query": "Q01",
+      "model": "six_collections",
+      "rows": 3,
+      "passed": true
+    },
+    {
+      "query": "Q01",
+      "model": "two_collections",
+      "rows": 3,
+      "passed": true
+    },
+    {
+      "query": "Q01",
+      "model": "one_collection",
+      "rows": 3,
+      "passed": true
+    },
+    {
+      "query": "Q02",
+      "model": "six_collections",
+      "rows": 3,
+      "passed": true
+    },
+    {
+      "query": "Q02",
+      "model": "two_collections",
+      "rows": 3,
+      "passed": true
+    },
+    {
+      "query": "Q02",
+      "model": "one_collection",
+      "rows": 3,
+      "passed": true
+    },
+    {
+      "query": "Q03",
+      "model": "six_collections",
+      "rows": 795,
+      "passed": true
+    },
+    {
+      "query": "Q03",
+      "model": "two_collections",
+      "rows": 795,
+      "passed": true
+    },
+    {
+      "query": "Q03",
+      "model": "one_collection",
+      "rows": 795,
+      "passed": true
+    },
+    {
+      "query": "Q04",
+      "model": "six_collections",
+      "rows": 1,
+      "passed": true
+    },
+    {
+      "query": "Q04",
+      "model": "two_collections",
+      "rows": 1,
+      "passed": true
+    },
+    {
+      "query": "Q04",
+      "model": "one_collection",
+      "rows": 1,
+      "passed": true
+    },
+    {
+      "query": "Q05",
+      "model": "six_collections",
+      "rows": 10,
+      "passed": true
+    },
+    {
+      "query": "Q05",
+      "model": "two_collections",
+      "rows": 10,
+      "passed": true
+    },
+    {
+      "query": "Q05",
+      "model": "one_collection",
+      "rows": 10,
+      "passed": true
+    },
+    {
+      "query": "Q06",
+      "model": "six_collections",
+      "rows": 250,
+      "passed": true
+    },
+    {
+      "query": "Q06",
+      "model": "two_collections",
+      "rows": 250,
+      "passed": true
+    },
+    {
+      "query": "Q06",
+      "model": "one_collection",
+      "rows": 250,
+      "passed": true
+    },
+    {
+      "query": "Q07",
+      "model": "six_collections",
+      "rows": 5489,
+      "passed": true
+    },
+    {
+      "query": "Q07",
+      "model": "two_collections",
+      "rows": 5489,
+      "passed": true
+    },
+    {
+      "query": "Q07",
+      "model": "one_collection",
+      "rows": 5489,
+      "passed": true
+    },
+    {
+      "query": "Q08",
+      "model": "six_collections",
+      "rows": 13,
+      "passed": true
+    },
+    {
+      "query": "Q08",
+      "model": "two_collections",
+      "rows": 13,
+      "passed": true
+    },
+    {
+      "query": "Q08",
+      "model": "one_collection",
+      "rows": 13,
+      "passed": true
+    },
+    {
+      "query": "Q09",
+      "model": "six_collections",
+      "rows": 20,
+      "passed": true
+    },
+    {
+      "query": "Q09",
+      "model": "two_collections",
+      "rows": 20,
+      "passed": true
+    },
+    {
+      "query": "Q09",
+      "model": "one_collection",
+      "rows": 20,
+      "passed": true
+    },
+    {
+      "query": "Q10",
+      "model": "six_collections",
+      "rows": 10,
+      "passed": true
+    },
+    {
+      "query": "Q10",
+      "model": "two_collections",
+      "rows": 10,
+      "passed": true
+    },
+    {
+      "query": "Q10",
+      "model": "one_collection",
+      "rows": 10,
+      "passed": true
+    },
+    {
+      "query": "Q11",
+      "model": "six_collections",
+      "rows": 60,
+      "passed": true
+    },
+    {
+      "query": "Q11",
+      "model": "two_collections",
+      "rows": 60,
+      "passed": true
+    },
+    {
+      "query": "Q11",
+      "model": "one_collection",
+      "rows": 60,
+      "passed": true
+    },
+    {
+      "query": "Q12",
+      "model": "six_collections",
+      "rows": 100,
+      "passed": true
+    },
+    {
+      "query": "Q12",
+      "model": "two_collections",
+      "rows": 100,
+      "passed": true
+    },
+    {
+      "query": "Q12",
+      "model": "one_collection",
+      "rows": 100,
+      "passed": true
+    },
+    {
+      "query": "Q13",
+      "model": "six_collections",
+      "rows": 13,
+      "passed": true
+    },
+    {
+      "query": "Q13",
+      "model": "two_collections",
+      "rows": 13,
+      "passed": true
+    },
+    {
+      "query": "Q13",
+      "model": "one_collection",
+      "rows": 13,
+      "passed": true
+    },
+    {
+      "query": "Q14",
+      "model": "six_collections",
+      "rows": 7833,
+      "passed": true
+    },
+    {
+      "query": "Q14",
+      "model": "two_collections",
+      "rows": 7833,
+      "passed": true
+    },
+    {
+      "query": "Q14",
+      "model": "one_collection",
+      "rows": 7833,
+      "passed": true
+    },
+    {
+      "query": "Q15",
+      "model": "six_collections",
+      "rows": 5565,
+      "passed": true
+    },
+    {
+      "query": "Q15",
+      "model": "two_collections",
+      "rows": 5565,
+      "passed": true
+    },
+    {
+      "query": "Q15",
+      "model": "one_collection",
+      "rows": 5565,
+      "passed": true
+    },
+    {
+      "query": "Q16",
+      "model": "six_collections",
+      "rows": 4870,
+      "passed": true
+    },
+    {
+      "query": "Q16",
+      "model": "two_collections",
+      "rows": 4870,
+      "passed": true
+    },
+    {
+      "query": "Q16",
+      "model": "one_collection",
+      "rows": 4870,
+      "passed": true
+    },
+    {
+      "query": "Q17",
+      "model": "six_collections",
+      "rows": 6096,
+      "passed": true
+    },
+    {
+      "query": "Q17",
+      "model": "two_collections",
+      "rows": 6096,
+      "passed": true
+    },
+    {
+      "query": "Q17",
+      "model": "one_collection",
+      "rows": 6096,
+      "passed": true
+    }
+  ],
+  "timings": [
+    {
+      "query": "Q01",
+      "engine": "mysql_baseline",
+      "median_ms": 19.965,
+      "min_ms": 19.519,
+      "samples_ms": [
+        19.965,
+        21.054,
+        19.519
+      ]
+    },
+    {
+      "query": "Q02",
+      "engine": "mysql_baseline",
+      "median_ms": 48.893,
+      "min_ms": 47.581,
+      "samples_ms": [
+        49.561,
+        48.893,
+        47.581
+      ]
+    },
+    {
+      "query": "Q03",
+      "engine": "mysql_baseline",
+      "median_ms": 23.674,
+      "min_ms": 23.537,
+      "samples_ms": [
+        23.674,
+        23.537,
+        24.212
+      ]
+    },
+    {
+      "query": "Q04",
+      "engine": "mysql_baseline",
+      "median_ms": 17.734,
+      "min_ms": 17.247,
+      "samples_ms": [
+        18.355,
+        17.734,
+        17.247
+      ]
+    },
+    {
+      "query": "Q05",
+      "engine": "mysql_baseline",
+      "median_ms": 47.423,
+      "min_ms": 46.962,
+      "samples_ms": [
+        46.962,
+        47.971,
+        47.423
+      ]
+    },
+    {
+      "query": "Q06",
+      "engine": "mysql_baseline",
+      "median_ms": 13.892,
+      "min_ms": 13.396,
+      "samples_ms": [
+        13.396,
+        13.892,
+        15.178
+      ]
+    },
+    {
+      "query": "Q07",
+      "engine": "mysql_baseline",
+      "median_ms": 51.375,
+      "min_ms": 49.197,
+      "samples_ms": [
+        61.582,
+        51.375,
+        49.197
+      ]
+    },
+    {
+      "query": "Q08",
+      "engine": "mysql_baseline",
+      "median_ms": 30.067,
+      "min_ms": 30.016,
+      "samples_ms": [
+        30.016,
+        30.226,
+        30.067
+      ]
+    },
+    {
+      "query": "Q09",
+      "engine": "mysql_baseline",
+      "median_ms": 16.617,
+      "min_ms": 16.585,
+      "samples_ms": [
+        16.617,
+        16.585,
+        17.317
+      ]
+    },
+    {
+      "query": "Q10",
+      "engine": "mysql_baseline",
+      "median_ms": 23.122,
+      "min_ms": 22.385,
+      "samples_ms": [
+        22.385,
+        23.122,
+        23.244
+      ]
+    },
+    {
+      "query": "Q11",
+      "engine": "mysql_baseline",
+      "median_ms": 7.68,
+      "min_ms": 7.679,
+      "samples_ms": [
+        7.68,
+        7.679,
+        7.988
+      ]
+    },
+    {
+      "query": "Q13",
+      "engine": "mysql_baseline",
+      "median_ms": 23.023,
+      "min_ms": 22.775,
+      "samples_ms": [
+        22.775,
+        23.023,
+        23.882
+      ]
+    },
+    {
+      "query": "Q14",
+      "engine": "mysql_baseline",
+      "median_ms": 66.476,
+      "min_ms": 65.292,
+      "samples_ms": [
+        68.323,
+        66.476,
+        65.292
+      ]
+    },
+    {
+      "query": "Q15",
+      "engine": "mysql_baseline",
+      "median_ms": 24.883,
+      "min_ms": 24.795,
+      "samples_ms": [
+        26.446,
+        24.795,
+        24.883
+      ]
+    },
+    {
+      "query": "Q16",
+      "engine": "mysql_baseline",
+      "median_ms": 48.296,
+      "min_ms": 46.861,
+      "samples_ms": [
+        48.465,
+        46.861,
+        48.296
+      ]
+    },
+    {
+      "query": "Q17",
+      "engine": "mysql_baseline",
+      "median_ms": 25.281,
+      "min_ms": 24.825,
+      "samples_ms": [
+        25.62,
+        24.825,
+        25.281
+      ]
+    },
+    {
+      "query": "Q01",
+      "engine": "mysql_indexed",
+      "median_ms": 13.49,
+      "min_ms": 13.462,
+      "samples_ms": [
+        13.462,
+        13.566,
+        13.49
+      ]
+    },
+    {
+      "query": "Q01",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1393.349,
+      "min_ms": 1388.049,
+      "samples_ms": [
+        1399.292,
+        1393.349,
+        1388.049
+      ]
+    },
+    {
+      "query": "Q01",
+      "engine": "mongodb_two_collections",
+      "median_ms": 337.987,
+      "min_ms": 331.2,
+      "samples_ms": [
+        337.987,
+        344.724,
+        331.2
+      ]
+    },
+    {
+      "query": "Q01",
+      "engine": "mongodb_one_collection",
+      "median_ms": 69.71,
+      "min_ms": 68.358,
+      "samples_ms": [
+        69.71,
+        68.358,
+        71.761
+      ]
+    },
+    {
+      "query": "Q02",
+      "engine": "mysql_indexed",
+      "median_ms": 29.054,
+      "min_ms": 28.539,
+      "samples_ms": [
+        28.539,
+        29.054,
+        29.525
+      ]
+    },
+    {
+      "query": "Q02",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1377.749,
+      "min_ms": 1361.34,
+      "samples_ms": [
+        1377.749,
+        1378.775,
+        1361.34
+      ]
+    },
+    {
+      "query": "Q02",
+      "engine": "mongodb_two_collections",
+      "median_ms": 331.094,
+      "min_ms": 329.076,
+      "samples_ms": [
+        331.094,
+        332.228,
+        329.076
+      ]
+    },
+    {
+      "query": "Q02",
+      "engine": "mongodb_one_collection",
+      "median_ms": 6.926,
+      "min_ms": 6.915,
+      "samples_ms": [
+        6.915,
+        6.926,
+        7.352
+      ]
+    },
+    {
+      "query": "Q03",
+      "engine": "mysql_indexed",
+      "median_ms": 13.728,
+      "min_ms": 13.571,
+      "samples_ms": [
+        17.817,
+        13.728,
+        13.571
+      ]
+    },
+    {
+      "query": "Q03",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1421.03,
+      "min_ms": 1401.184,
+      "samples_ms": [
+        1458.528,
+        1401.184,
+        1421.03
+      ]
+    },
+    {
+      "query": "Q03",
+      "engine": "mongodb_two_collections",
+      "median_ms": 340.71,
+      "min_ms": 335.247,
+      "samples_ms": [
+        335.247,
+        349.58,
+        340.71
+      ]
+    },
+    {
+      "query": "Q03",
+      "engine": "mongodb_one_collection",
+      "median_ms": 71.369,
+      "min_ms": 69.794,
+      "samples_ms": [
+        69.794,
+        71.369,
+        72.61
+      ]
+    },
+    {
+      "query": "Q04",
+      "engine": "mysql_indexed",
+      "median_ms": 5.1,
+      "min_ms": 4.819,
+      "samples_ms": [
+        5.1,
+        4.819,
+        5.187
+      ]
+    },
+    {
+      "query": "Q04",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1384.863,
+      "min_ms": 1378.567,
+      "samples_ms": [
+        1378.567,
+        1384.863,
+        1387.345
+      ]
+    },
+    {
+      "query": "Q04",
+      "engine": "mongodb_two_collections",
+      "median_ms": 340.48,
+      "min_ms": 328.175,
+      "samples_ms": [
+        340.48,
+        351.206,
+        328.175
+      ]
+    },
+    {
+      "query": "Q04",
+      "engine": "mongodb_one_collection",
+      "median_ms": 71.119,
+      "min_ms": 70.524,
+      "samples_ms": [
+        71.882,
+        70.524,
+        71.119
+      ]
+    },
+    {
+      "query": "Q05",
+      "engine": "mysql_indexed",
+      "median_ms": 30.192,
+      "min_ms": 29.831,
+      "samples_ms": [
+        30.192,
+        30.536,
+        29.831
+      ]
+    },
+    {
+      "query": "Q05",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1351.941,
+      "min_ms": 1346.691,
+      "samples_ms": [
+        1351.941,
+        1355.822,
+        1346.691
+      ]
+    },
+    {
+      "query": "Q05",
+      "engine": "mongodb_two_collections",
+      "median_ms": 357.852,
+      "min_ms": 327.446,
+      "samples_ms": [
+        357.852,
+        360.903,
+        327.446
+      ]
+    },
+    {
+      "query": "Q05",
+      "engine": "mongodb_one_collection",
+      "median_ms": 6.812,
+      "min_ms": 6.653,
+      "samples_ms": [
+        6.812,
+        7.133,
+        6.653
+      ]
+    },
+    {
+      "query": "Q06",
+      "engine": "mysql_indexed",
+      "median_ms": 8.467,
+      "min_ms": 8.183,
+      "samples_ms": [
+        8.582,
+        8.467,
+        8.183
+      ]
+    },
+    {
+      "query": "Q06",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1385.839,
+      "min_ms": 1368.435,
+      "samples_ms": [
+        1396.885,
+        1385.839,
+        1368.435
+      ]
+    },
+    {
+      "query": "Q06",
+      "engine": "mongodb_two_collections",
+      "median_ms": 341.587,
+      "min_ms": 341.289,
+      "samples_ms": [
+        342.078,
+        341.587,
+        341.289
+      ]
+    },
+    {
+      "query": "Q06",
+      "engine": "mongodb_one_collection",
+      "median_ms": 68.146,
+      "min_ms": 67.137,
+      "samples_ms": [
+        68.212,
+        68.146,
+        67.137
+      ]
+    },
+    {
+      "query": "Q07",
+      "engine": "mysql_indexed",
+      "median_ms": 55.195,
+      "min_ms": 55.153,
+      "samples_ms": [
+        66.983,
+        55.195,
+        55.153
+      ]
+    },
+    {
+      "query": "Q07",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1415.356,
+      "min_ms": 1400.139,
+      "samples_ms": [
+        1400.139,
+        1458.176,
+        1415.356
+      ]
+    },
+    {
+      "query": "Q07",
+      "engine": "mongodb_two_collections",
+      "median_ms": 387.324,
+      "min_ms": 386.551,
+      "samples_ms": [
+        388.229,
+        387.324,
+        386.551
+      ]
+    },
+    {
+      "query": "Q07",
+      "engine": "mongodb_one_collection",
+      "median_ms": 110.955,
+      "min_ms": 109.892,
+      "samples_ms": [
+        109.892,
+        110.955,
+        112.37
+      ]
+    },
+    {
+      "query": "Q08",
+      "engine": "mysql_indexed",
+      "median_ms": 51.128,
+      "min_ms": 50.566,
+      "samples_ms": [
+        51.128,
+        50.566,
+        52.201
+      ]
+    },
+    {
+      "query": "Q08",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1372.585,
+      "min_ms": 1368.079,
+      "samples_ms": [
+        1368.079,
+        1397.922,
+        1372.585
+      ]
+    },
+    {
+      "query": "Q08",
+      "engine": "mongodb_two_collections",
+      "median_ms": 335.492,
+      "min_ms": 325.376,
+      "samples_ms": [
+        335.492,
+        337.439,
+        325.376
+      ]
+    },
+    {
+      "query": "Q08",
+      "engine": "mongodb_one_collection",
+      "median_ms": 8.894,
+      "min_ms": 8.631,
+      "samples_ms": [
+        8.894,
+        8.631,
+        9.178
+      ]
+    },
+    {
+      "query": "Q09",
+      "engine": "mysql_indexed",
+      "median_ms": 7.895,
+      "min_ms": 7.677,
+      "samples_ms": [
+        7.96,
+        7.895,
+        7.677
+      ]
+    },
+    {
+      "query": "Q09",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1393.777,
+      "min_ms": 1355.818,
+      "samples_ms": [
+        1393.777,
+        1355.818,
+        1396.799
+      ]
+    },
+    {
+      "query": "Q09",
+      "engine": "mongodb_two_collections",
+      "median_ms": 338.199,
+      "min_ms": 334.7,
+      "samples_ms": [
+        334.7,
+        348.574,
+        338.199
+      ]
+    },
+    {
+      "query": "Q09",
+      "engine": "mongodb_one_collection",
+      "median_ms": 67.827,
+      "min_ms": 66.721,
+      "samples_ms": [
+        68.59,
+        66.721,
+        67.827
+      ]
+    },
+    {
+      "query": "Q10",
+      "engine": "mysql_indexed",
+      "median_ms": 38.875,
+      "min_ms": 38.774,
+      "samples_ms": [
+        38.875,
+        39.899,
+        38.774
+      ]
+    },
+    {
+      "query": "Q10",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1377.445,
+      "min_ms": 1355.966,
+      "samples_ms": [
+        1377.445,
+        1423.386,
+        1355.966
+      ]
+    },
+    {
+      "query": "Q10",
+      "engine": "mongodb_two_collections",
+      "median_ms": 341.364,
+      "min_ms": 337.759,
+      "samples_ms": [
+        341.364,
+        337.759,
+        344.207
+      ]
+    },
+    {
+      "query": "Q10",
+      "engine": "mongodb_one_collection",
+      "median_ms": 70.897,
+      "min_ms": 69.913,
+      "samples_ms": [
+        69.913,
+        70.897,
+        74.816
+      ]
+    },
+    {
+      "query": "Q11",
+      "engine": "mysql_indexed",
+      "median_ms": 11.73,
+      "min_ms": 11.669,
+      "samples_ms": [
+        11.86,
+        11.73,
+        11.669
+      ]
+    },
+    {
+      "query": "Q11",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1369.052,
+      "min_ms": 1367.133,
+      "samples_ms": [
+        1390.93,
+        1367.133,
+        1369.052
+      ]
+    },
+    {
+      "query": "Q11",
+      "engine": "mongodb_two_collections",
+      "median_ms": 63.848,
+      "min_ms": 61.932,
+      "samples_ms": [
+        63.848,
+        61.932,
+        68.031
+      ]
+    },
+    {
+      "query": "Q11",
+      "engine": "mongodb_one_collection",
+      "median_ms": 10.241,
+      "min_ms": 9.915,
+      "samples_ms": [
+        10.241,
+        10.685,
+        9.915
+      ]
+    },
+    {
+      "query": "Q13",
+      "engine": "mysql_indexed",
+      "median_ms": 40.221,
+      "min_ms": 40.003,
+      "samples_ms": [
+        40.221,
+        40.709,
+        40.003
+      ]
+    },
+    {
+      "query": "Q13",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1370.466,
+      "min_ms": 1365.56,
+      "samples_ms": [
+        1382.97,
+        1370.466,
+        1365.56
+      ]
+    },
+    {
+      "query": "Q13",
+      "engine": "mongodb_two_collections",
+      "median_ms": 342.961,
+      "min_ms": 341.964,
+      "samples_ms": [
+        341.964,
+        342.961,
+        345.963
+      ]
+    },
+    {
+      "query": "Q13",
+      "engine": "mongodb_one_collection",
+      "median_ms": 67.28,
+      "min_ms": 66.433,
+      "samples_ms": [
+        66.433,
+        67.28,
+        71.48
+      ]
+    },
+    {
+      "query": "Q14",
+      "engine": "mysql_indexed",
+      "median_ms": 80.447,
+      "min_ms": 80.446,
+      "samples_ms": [
+        80.447,
+        80.446,
+        86.947
+      ]
+    },
+    {
+      "query": "Q14",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1425.966,
+      "min_ms": 1410.397,
+      "samples_ms": [
+        1425.966,
+        1410.397,
+        1473.366
+      ]
+    },
+    {
+      "query": "Q14",
+      "engine": "mongodb_two_collections",
+      "median_ms": 418.401,
+      "min_ms": 400.804,
+      "samples_ms": [
+        418.401,
+        400.804,
+        474.868
+      ]
+    },
+    {
+      "query": "Q14",
+      "engine": "mongodb_one_collection",
+      "median_ms": 120.506,
+      "min_ms": 120.2,
+      "samples_ms": [
+        120.506,
+        120.2,
+        195.896
+      ]
+    },
+    {
+      "query": "Q15",
+      "engine": "mysql_indexed",
+      "median_ms": 24.558,
+      "min_ms": 24.549,
+      "samples_ms": [
+        24.549,
+        24.558,
+        25.045
+      ]
+    },
+    {
+      "query": "Q15",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1481.467,
+      "min_ms": 1431.141,
+      "samples_ms": [
+        1431.141,
+        1567.267,
+        1481.467
+      ]
+    },
+    {
+      "query": "Q15",
+      "engine": "mongodb_two_collections",
+      "median_ms": 368.151,
+      "min_ms": 357.758,
+      "samples_ms": [
+        368.151,
+        357.758,
+        383.038
+      ]
+    },
+    {
+      "query": "Q15",
+      "engine": "mongodb_one_collection",
+      "median_ms": 90.543,
+      "min_ms": 89.973,
+      "samples_ms": [
+        90.543,
+        89.973,
+        92.314
+      ]
+    },
+    {
+      "query": "Q16",
+      "engine": "mysql_indexed",
+      "median_ms": 44.064,
+      "min_ms": 43.5,
+      "samples_ms": [
+        48.555,
+        43.5,
+        44.064
+      ]
+    },
+    {
+      "query": "Q16",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1431.989,
+      "min_ms": 1414.826,
+      "samples_ms": [
+        1414.826,
+        1431.989,
+        1446.566
+      ]
+    },
+    {
+      "query": "Q16",
+      "engine": "mongodb_two_collections",
+      "median_ms": 361.192,
+      "min_ms": 359.343,
+      "samples_ms": [
+        359.343,
+        361.192,
+        377.218
+      ]
+    },
+    {
+      "query": "Q16",
+      "engine": "mongodb_one_collection",
+      "median_ms": 88.336,
+      "min_ms": 88.333,
+      "samples_ms": [
+        88.336,
+        88.333,
+        90.152
+      ]
+    },
+    {
+      "query": "Q17",
+      "engine": "mysql_indexed",
+      "median_ms": 25.364,
+      "min_ms": 24.443,
+      "samples_ms": [
+        24.443,
+        25.364,
+        26.643
+      ]
+    },
+    {
+      "query": "Q17",
+      "engine": "mongodb_six_collections",
+      "median_ms": 1433.563,
+      "min_ms": 1412.381,
+      "samples_ms": [
+        1433.563,
+        1412.381,
+        1629.519
+      ]
+    },
+    {
+      "query": "Q17",
+      "engine": "mongodb_two_collections",
+      "median_ms": 376.206,
+      "min_ms": 372.937,
+      "samples_ms": [
+        376.206,
+        379.923,
+        372.937
+      ]
+    },
+    {
+      "query": "Q17",
+      "engine": "mongodb_one_collection",
+      "median_ms": 108.104,
+      "min_ms": 103.567,
+      "samples_ms": [
+        103.567,
+        110.81,
+        108.104
+      ]
+    }
+  ],
+  "timing_method": "One warm-up then repeated client wall time including fetch and decoding; Q12 excluded from timings"
+}
