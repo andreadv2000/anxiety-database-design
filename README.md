@@ -10,6 +10,24 @@ analytical questions, strict schemas, repeatable setup, and automated cross-engi
 **Authors of the original coursework:** Andrea Di Vincenzo and Mattia Mungo.
 This is an academic database exercise. It does not establish clinical findings or causal relationships.
 
+## Problem
+
+The same snapshot data can be stored as normalized relational tables or as MongoDB documents
+with different degrees of embedding. The project asks what each design gains and costs for the
+same 17 analytical questions: integrity and explicit relationships in SQL, against fewer lookups
+and duplicated values as documents are embedded more deeply.
+
+## Method
+
+1. Model persons, health metrics, psychological profiles and three category dimensions as six
+   MySQL tables with primary and foreign keys and integrity constraints.
+2. Map the same entities to three MongoDB designs: six collections, two collections, and one
+   collection with nested documents, each with schema validators and unique indexes.
+3. Load the same data into all four models and answer the 17 questions in SQL and in MongoDB
+   aggregation pipelines.
+4. Check that every MongoDB model returns the same result multiset as SQL, then compare SQL
+   timings before and after secondary indexes and inspect the query plans.
+
 ## What the project demonstrates
 
 - Relational modeling with six tables, primary and foreign keys, and integrity constraints.
